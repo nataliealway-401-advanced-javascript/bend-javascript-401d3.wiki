@@ -6,3 +6,4 @@
 * A Reducer always returns the NEW STATE of your application.
 * The INITIAL STATE of your application, initialState is the second argument passed into the createStore function call.
 * `Store.getState()` will return the current state of your application. Where Store is a valid Redux STORE.
+* `applyMiddleWare()` function and the thunk package you are able to bind your state and dispatch to functions. 
